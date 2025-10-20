@@ -1,26 +1,26 @@
 package com.example.listgrid.data
 
 import androidx.annotation.DrawableRes
+import androidx.annotation.StringRes
 import com.example.listgrid.R
 
 data class Food(
-    val name: String,
-    val category: String,
-    val price: String,
+    @StringRes val name: Int,
+    @StringRes val category: Int,
+    @StringRes val price: Int,
     @DrawableRes val img: Int,
 )
 
 val listFood = listOf(
-
-    Food("Bakso Sapi", "Makanan Kuah", "Rp.20,000.00",  R.drawable.baksosapi),
-    Food("Ketoprak", "Makanan Kacang", "Rp.15,000.00",  R.drawable.ketoprak),
-    Food("Nasi Goreng", "Makanan Nasi", "Rp.20,000.00",  R.drawable.nasigoreng),
-    Food("Sate Ayam", "Makanan Kuah", "Rp.10,000.00",  R.drawable.sateayam),
-    Food("Soto Ayam", "Makanan Kuah", "Rp.15,000.00",  R.drawable.sotoayam),
-    Food("Soto Sapi", "Makanan Kuah", "Rp.20,000.00",  R.drawable.sotosapi),
-    Food("Rawon", "Makanan Kuah", "Rp.20,000.00",  R.drawable.rawon),
-    Food("Nasi Telur", "Makanan Nasi", "Rp.15,000.00",  R.drawable.nasitelur),
-    Food("Lotek", "Makanan Nasi", "Rp.10,000.00",  R.drawable.lotek),
-    Food("Mie Ayam", "Makanan Mie", "Rp.15,000.00",R.drawable.mieayam)
+    Food(R.string.bakso_sapi, R.string.makanan_kuah, R.string.price_20k, R.drawable.baksosapi),
+    Food(R.string.ketoprak, R.string.makanan_kacang, R.string.price_15k, R.drawable.ketoprak),
+    Food(R.string.nasi_goreng, R.string.makanan_nasi, R.string.price_20k, R.drawable.nasigoreng),
+    Food(R.string.sate_ayam, R.string.makanan_kuah, R.string.price_10k, R.drawable.sateayam),
+    Food(R.string.soto_ayam, R.string.makanan_kuah, R.string.price_15k, R.drawable.sotoayam),
+    Food(R.string.soto_sapi, R.string.makanan_kuah, R.string.price_20k, R.drawable.sotosapi),
+    Food(R.string.rawon, R.string.makanan_kuah, R.string.price_20k, R.drawable.rawon),
+    Food(R.string.nasi_telur, R.string.makanan_nasi, R.string.price_15k, R.drawable.nasitelur),
+    Food(R.string.lotek, R.string.makanan_nasi, R.string.price_10k, R.drawable.lotek),
+    Food(R.string.mie_ayam, R.string.makanan_mie, R.string.price_15k, R.drawable.mieayam)
 )
 

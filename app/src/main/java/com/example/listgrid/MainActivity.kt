@@ -5,6 +5,7 @@ import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.annotation.StringRes
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
@@ -23,6 +24,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -123,7 +125,7 @@ fun ItemFoodsList(food: Food) {
         ) {
             Image(
                 painter = painterResource(food.img),
-                contentDescription = food.name,
+                contentDescription = stringResource(food.name),
                 modifier = Modifier.width(150.dp),
                 contentScale = ContentScale.Crop
             )
@@ -134,20 +136,20 @@ fun ItemFoodsList(food: Food) {
                 modifier = Modifier.weight(1f)
             ) {
                 Text(
-                    text = food.name,
+                    text = stringResource(food.name),
                     fontSize = 18.sp,
                     fontWeight = FontWeight.Bold,
                     color = Color(0xFF333333)
                 )
                 Spacer(modifier = Modifier.height(4.dp))
                 Text(
-                    text = food.category,
+                    text = stringResource(food.category),
                     fontSize = 14.sp,
                     color = Color(0xFF666666)
                 )
                 Spacer(modifier = Modifier.height(4.dp))
                 Text(
-                    text = food.price,
+                    text = stringResource(food.price),
                     fontSize = 16.sp,
                     fontWeight = FontWeight.SemiBold,
                     color = Color(0xFFFF6B6B)
@@ -177,7 +179,7 @@ fun ItemFoodsGrid(food: Food) {
         ) {
             Image(
                 painter = painterResource(food.img),
-                contentDescription = food.name,
+                contentDescription = stringResource(food.name),
                 modifier = Modifier.fillMaxWidth()
                     .height(100.dp),
                 contentScale = ContentScale.Crop
@@ -190,19 +192,19 @@ fun ItemFoodsGrid(food: Food) {
                 Spacer(modifier = Modifier.height(12.dp))
 
                 Text(
-                    text = food.name,
+                    text = stringResource(food.name),
                     fontSize = 16.sp,
                     fontWeight = FontWeight.Bold,
                     color = Color(0xFF333333)
                 )
                 Text(
-                    text = food.category,
+                    text = stringResource(food.category),
                     fontSize = 12.sp,
                     color = Color(0xFF666666)
                 )
                 Spacer(modifier = Modifier.height(4.dp))
                 Text(
-                    text = food.price,
+                    text = stringResource(food.price),
                     fontSize = 14.sp,
                     fontWeight = FontWeight.SemiBold,
                     color = Color(0xFFFF6B6B)
